@@ -1,10 +1,10 @@
 # HUD for Audi A4 B9 (MLB-Evo) — Android companion app
 
-[Русская версия](README_ru.md) · [SuperMini firmware and wiring](https://github.com/WARMW00D/HUD-Audi-A4-B9-MLB-Evo-ESP32-S3-SuperMini-LCD-2.79-NV3007-BLE)
+[Русская версия](README_ru.md) · [SuperMini firmware and wiring](https://github.com/WARMW00D/HUD-VAG-MQB-MLB_Evo-CAN_bus-ESP32-S3-without-Touch-with_Navigation)
 
 Native Android BLE app for the Audi HUD project by WARMW00D. It changes HUD settings and sends application firmware over BLE. App **1.6.0**, Android **8.0+**, interface **RU / EN**. Package/application ID: `ru.hud.supermini`.
 
-The project grew from the [Waveshare HUD](https://github.com/WARMW00D/HUD-Audi-A4-B9-MLB-Evo-Waveshare-ESP32-S3-Touch-LCD-3.49) and its SuperMini adaptation. **The current app targets the SuperMini phone GATT services:** settings firmware v28.1/v28.2 and v29.0 or later (current: v30.0.x); OTA requires v29.0 or a compatible later firmware. The existing Waveshare firmware needs those services ported before this app can control it.
+The project grew from the [Waveshare HUD](https://github.com/WARMW00D/HUD-VAG-MQB-MLB_Evo-CAN_bus-ESP32-S3-with_Touch-with_Navigation) and its SuperMini adaptation. **The current app targets the SuperMini phone GATT services:** settings firmware v28.1/v28.2 and v29.0 or later (current: v30.0.x); OTA requires v29.0 or a compatible later firmware. The existing Waveshare firmware needs those services ported before this app can control it.
 
 ## Tank capacity, acceleration bar and overspeed tolerance
 
@@ -51,11 +51,11 @@ Screenshots supplied by WARMW00D, showing the English interface.
 
 ## Download Android APK
 
-[Version 1.6.0 release page](https://github.com/WARMW00D/HUD-Audi-A4-B9-MLB-Evo-Android-App/releases/tag/v1.6.0).
+[Version 1.6.0 release page](https://github.com/WARMW00D/HUD-Control-App-MQB-MLB-Evo-Android/releases/tag/v1.6.0).
 
-- [Release APK](https://github.com/WARMW00D/HUD-Audi-A4-B9-MLB-Evo-Android-App/releases/download/v1.6.0/HUD-Control-1.6.0-release.apk) — signed build for normal installation.
-- [Debug APK](https://github.com/WARMW00D/HUD-Audi-A4-B9-MLB-Evo-Android-App/releases/download/v1.6.0/HUD-Control-1.6.0-debug.apk) — debug build; install with `adb install -t HUD-Control-1.6.0-debug.apk` if Android reports `testOnly=true`.
-- [SHA-256 checksums](https://github.com/WARMW00D/HUD-Audi-A4-B9-MLB-Evo-Android-App/releases/download/v1.6.0/SHA256SUMS-1.6.0.txt).
+- [Release APK](https://github.com/WARMW00D/HUD-Control-App-MQB-MLB-Evo-Android/releases/download/v1.6.0/HUD-Control-1.6.0-release.apk) — signed build for normal installation.
+- [Debug APK](https://github.com/WARMW00D/HUD-Control-App-MQB-MLB-Evo-Android/releases/download/v1.6.0/HUD-Control-1.6.0-debug.apk) — debug build; install with `adb install -t HUD-Control-1.6.0-debug.apk` if Android reports `testOnly=true`.
+- [SHA-256 checksums](https://github.com/WARMW00D/HUD-Control-App-MQB-MLB-Evo-Android/releases/download/v1.6.0/SHA256SUMS-1.6.0.txt).
 
 Release and debug use different signing keys: switching requires uninstalling the old app and removes its local settings. Keep the release signing key for future updates. OTA requires firmware v29.0 initially installed over USB with the two-slot partition table.
 

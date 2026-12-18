@@ -29,7 +29,7 @@ Capacity 0 indicates no usable OTA layout. The firmware sends Service Changed wh
 
 ## Update the Android app
 
-Build app 1.4.1 from [the Android repository](https://github.com/WARMW00D/HUD-Audi-A4-B9-MLB-Evo-Android-App). Install over the old app with the same application ID and signing key. Keep the existing Android project’s wrapper/local SDK configuration if replacing only `app/`. Use Gradle 8.9 / AGP 8.7.3 and an ASCII-only Windows path.
+Build app 1.4.1 from [the Android repository](https://github.com/WARMW00D/HUD-Control-App-MQB-MLB-Evo-Android). Install over the old app with the same application ID and signing key. Keep the existing Android project’s wrapper/local SDK configuration if replacing only `app/`. Use Gradle 8.9 / AGP 8.7.3 and an ASCII-only Windows path.
 
 ## Select the right image
 
